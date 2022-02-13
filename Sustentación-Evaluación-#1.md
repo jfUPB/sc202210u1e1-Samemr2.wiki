@@ -92,7 +92,7 @@ _Bajo nivel:_
 	@fill 
 	M=D
 ```
-**Utilizamos la función PAINT para que recorra cada pixel de la pantalla **
+**Utilizamos la función PAINT para que recorra cada pixel de la pantalla.**
 
 _Alto nivel:_ 
 ```
