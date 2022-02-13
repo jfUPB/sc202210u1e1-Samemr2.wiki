@@ -92,7 +92,7 @@ _Bajo nivel:_
 	@fill 
 	M=D
 ```
-**Utilizamos la función PAINT para que recorra cada pixel de la pantalla.**
+**Utilizamos la función PAINT para que recorra cada pixel de la pantalla, y se realiza el ciclo de iteración.**
 
 _Alto nivel:_ 
 ```
@@ -102,6 +102,11 @@ void Paint ()
     {
         RAM[i] = fill;
     }
+}
+
+while (true)
+{
+    Keyboard_input();
 }
 ```
 _Bajo nivel:_
